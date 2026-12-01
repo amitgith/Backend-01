@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import { env } from "./env.js";
 
 /**
- * Connects to the configured MongoDB instance.
+ * Connects to the configured
  * @returns {Promise<typeof mongoose>}
  */
 export async function connectDatabase() {
