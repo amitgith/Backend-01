@@ -26,3 +26,24 @@ let product: any = {
 
 product.name.toLowerCase();
 product.description.toUpperCase();
+
+// Array
+// let names = ["Amit", "Sanjeet", "Ram"];
+let items: Array<string | number> = [1, "two", 3, "four"];
+items.push(44);
+items.push("fifty-five");
+
+// tuples
+
+let location: [number, number] = [40.1255, -74.256];
+let user: [string, number] = ["Alice", 30];
+// user[2];
+
+// empty array
+// let bd = ["string", 25];
+let bd: string[][];
+
+bd = [
+  ["one", "two"],
+  ["three", "four"],
+];
